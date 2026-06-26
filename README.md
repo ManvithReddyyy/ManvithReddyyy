@@ -18,8 +18,3 @@ I am a developer focused on building scalable and robust web applications. I am 
 - **Focus:** Modern web development and software engineering.
 - **Contact:** [manvithreddyaddula@gmail.com](mailto:manvithreddyaddula@gmail.com)
 
-### GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ManvithReddyyy&show_icons=true&theme=transparent&hide_border=true&title_color=555555&icon_color=555555&text_color=777777&hide_rank=true" alt="GitHub Stats" />
-</p>
